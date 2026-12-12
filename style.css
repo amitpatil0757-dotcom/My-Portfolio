@@ -1,3 +1,5 @@
+/* Basic Settings */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,6 +12,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
+/* Header */
 
 header {
     background-color: #1e293b;
@@ -22,6 +25,8 @@ header h1 {
     margin-bottom: 15px;
 }
 
+/* Navigation */
+
 nav a {
     color: white;
     text-decoration: none;
@@ -32,6 +37,8 @@ nav a {
 nav a:hover {
     color: #38bdf8;
 }
+
+/* Home Section */
 
 .home {
     text-align: center;
@@ -61,6 +68,8 @@ nav a:hover {
     margin-bottom: 25px;
 }
 
+/* Button */
+
 .btn {
     background-color: #38bdf8;
     color: #0f172a;
@@ -73,6 +82,8 @@ nav a:hover {
     background-color: white;
 }
 
+/* All Sections */
+
 section {
     padding: 40px 20px;
     text-align: center;
@@ -82,6 +93,8 @@ section h2 {
     color: #38bdf8;
     margin-bottom: 25px;
 }
+
+/* Skills */
 
 ul {
     list-style: none;
@@ -102,11 +115,27 @@ ul li:hover {
     transform: scale(1.05);
 }
 
+/* Qualification */
 
-#qualification p {
-    margin: 10px;
+.qualification-box {
+    background-color: #1e293b;
+    padding: 25px;
+    margin: auto;
+    max-width: 600px;
+    border-radius: 8px;
 }
 
+.qualification-box h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.qualification-box p {
+    margin: 12px;
+    line-height: 1.6;
+}
+
+/* Projects */
 
 .project {
     background-color: #1e293b;
@@ -114,6 +143,7 @@ ul li:hover {
     margin: 15px auto;
     max-width: 500px;
     border-radius: 8px;
+    transition: 0.3s;
 }
 
 .project h3 {
@@ -125,15 +155,32 @@ ul li:hover {
     transform: translateY(-5px);
 }
 
+/* Contact */
 
-#contact p {
-    margin: 12px;
+.contact-box {
+    background-color: #1e293b;
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 8px;
 }
 
-#contact a {
+.contact-box p {
+    margin: 15px;
+    line-height: 1.6;
+}
+
+.contact-box a {
     color: #38bdf8;
     text-decoration: none;
 }
+
+.contact-box a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* Footer */
 
 footer {
     background-color: #1e293b;
